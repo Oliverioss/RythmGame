@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/RainPow/Scenes/MainMenu.unity
+    guid: c790872d87786084fb6a42f0034b24c9
+  - enabled: 1
+    path: Assets/RainPow/Scenes/SelectorMenu.unity
+    guid: 28529e25586f33241b5a388646c9291b
+  - enabled: 1
+    path: Assets/RainPow/Scenes/Song1EasyGame.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/RainPow/Scenes/Results.unity
+    guid: 499805b9df0896f45868c6a18e35a520
+  - enabled: 1
+    path: Assets/RainPow/Scenes/Song2NormalGame.unity
+    guid: c9f72c676c39fcf4ea3330e3a8bfeadd
+  - enabled: 1
+    path: Assets/RainPow/Scenes/Song2EasyGame.unity
+    guid: fc173da41cd5a8c44a09388f94235c33
+  - enabled: 1
+    path: Assets/RainPow/Scenes/SettingsMenu.unity
+    guid: 4887e67f78051e24e86567d2d8491a21
+  - enabled: 1
+    path: Assets/RainPow/Scenes/Credits.unity
+    guid: a6b13b1c421ff5e49801bf20ac01017c
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

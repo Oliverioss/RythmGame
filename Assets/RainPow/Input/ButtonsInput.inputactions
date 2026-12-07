@@ -1,0 +1,99 @@
+{
+    "version": 1,
+    "name": "ButtonsInput",
+    "maps": [
+        {
+            "name": "Notes",
+            "id": "5a1e6b44-56e7-4fcd-b34c-6c116d34c63f",
+            "actions": [
+                {
+                    "name": "FirstNote",
+                    "type": "PassThrough",
+                    "id": "ba8c6422-ea46-4796-a7df-2827ca38d1c3",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "SecondNote",
+                    "type": "Button",
+                    "id": "71a57aef-8221-440d-93ec-84e7ee503fef",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "ThirdNote",
+                    "type": "Button",
+                    "id": "68253928-e676-4378-a621-99e5ee0b025a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "FourthNote",
+                    "type": "Button",
+                    "id": "b15ed813-46b7-4739-a263-94de4361f730",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "8ba3a7da-f6f6-4a9d-98a9-9150b031d348",
+                    "path": "<Keyboard>/leftArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FirstNote",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dfb9e2e0-a305-4a47-aea7-defb532a87e0",
+                    "path": "<Keyboard>/upArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "SecondNote",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4b29bccb-a73f-46bd-b032-2c096197ec6e",
+                    "path": "<Keyboard>/downArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ThirdNote",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "57facca2-c517-47db-88f4-530f8951ebfe",
+                    "path": "<Keyboard>/rightArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "FourthNote",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
