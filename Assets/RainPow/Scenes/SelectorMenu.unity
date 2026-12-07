@@ -1522,7 +1522,8 @@ MonoBehaviour:
   isNormal1: 0
   isEasy2: 0
   isNormal2: 0
-  toggle: {fileID: 0}
+  toggle: {fileID: 1056434598}
+  toggleText: {fileID: 1844693675}
 --- !u!4 &1051979955
 Transform:
   m_ObjectHideFlags: 0

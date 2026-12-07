@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class MenuManager : MonoBehaviour
 {
@@ -10,6 +11,8 @@ public class MenuManager : MonoBehaviour
     [SerializeField] private bool isEasy2;
     [SerializeField] private bool isNormal2;
     [SerializeField] private Toggle toggle;
+    [SerializeField] private TextMeshProUGUI toggleText;
+
     static MenuManager instance;
     public static bool deadActive;
 
@@ -25,6 +28,10 @@ public class MenuManager : MonoBehaviour
 
     void Start()
     {
+        if (toggleText != null)
+        {
+            toggleText.enabled = deadActive;
+        }
         if (selectorCanvas1 != null) selectorCanvas1.SetActive(false);
         if (selectorCanvas2 != null) selectorCanvas2.SetActive(false);
     }
@@ -32,7 +39,7 @@ public class MenuManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
     private void OnEnable()
     {
@@ -54,11 +61,22 @@ public class MenuManager : MonoBehaviour
 
     private void BindToggle(Toggle toggle)
     {
-        if (toggle == null) return; 
+        if (toggle == null)
+        {
+            if (toggleText != null)
+            {
+                toggleText.enabled = deadActive;
+            }
+            return;
+        }
 
         toggle.onValueChanged.RemoveListener(HandleToggleChanged);
         toggle.SetIsOnWithoutNotify(deadActive);
         toggle.onValueChanged.AddListener(HandleToggleChanged);
+        if (toggleText != null)
+        {
+            toggleText.enabled = toggle.isOn;
+        }
     }
 
     private void UnbindToggle(Toggle toggle)
@@ -136,6 +154,10 @@ public class MenuManager : MonoBehaviour
     }
     public void HandleToggleChanged(bool isOn)
     {
+        if (toggleText != null)
+        {
+            toggleText.enabled = isOn;
+        }
         deadActive = isOn;
     }
 

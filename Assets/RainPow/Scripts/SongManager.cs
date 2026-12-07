@@ -80,17 +80,17 @@ public abstract class SongManager : MonoBehaviour
         songStarted = false;
         songEnded = false;
 
-        AudioSource src = ActiveAudioSource;
-        if (src != null)
+        AudioSource audioSource = ActiveAudioSource;
+        if (audioSource != null)
         {
             // Corta lo que sonara de la partida anterior (el AudioManager persiste entre escenas)
-            src.Stop();
-            if (src.clip != null) src.timeSamples = 0;
+            audioSource.Stop();
+            if (audioSource.clip != null) audioSource.timeSamples = 0;
 
-            src.loop = false;
+            audioSource.loop = false;
             if (AudioManager.Instance != null)
             {
-                src.volume = AudioManager.Instance.GetMusicVolume();
+                audioSource.volume = AudioManager.Instance.GetMusicVolume();
             }
         }
 
