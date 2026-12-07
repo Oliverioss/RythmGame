@@ -263,35 +263,4 @@ public class HoldTaperEffect : BaseMeshEffect // Es para la perspectiva de la no
         vertexHelper.Clear();
         vertexHelper.AddUIVertexTriangleStream(verts);
     }
-    /*public override void ModifyMesh(VertexHelper vertexHelper) // Para la largura, porque cada una puede ser distinta
-    {
-        if (!IsActive() || vertexHelper.currentVertCount == 0) return;
-
-        List<UIVertex> verts = new List<UIVertex>();
-        vertexHelper.GetUIVertexStream(verts);
-
-        float minY = float.MaxValue;
-        float maxY = float.MinValue;
-        for (int i = 0; i < verts.Count; i++)
-        {
-            float y = verts[i].position.y;
-            if (y < minY) minY = y;
-            if (y > maxY) maxY = y;
-        }
-
-        float height = maxY - minY;
-        if (height <= 0.0001f) return;
-
-        for (int i = 0; i < verts.Count; i++)
-        {
-            UIVertex v = verts[i];
-            float t = Mathf.Clamp01((v.position.y - minY) / height);
-            float scaleX = Mathf.Lerp(1f, topWidthRatio, t);
-            v.position.x *= scaleX;
-            verts[i] = v;
-        }
-
-        vertexHelper.Clear();
-        vertexHelper.AddUIVertexTriangleStream(verts);
-    }*/
 }

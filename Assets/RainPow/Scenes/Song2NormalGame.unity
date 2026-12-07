@@ -177,15 +177,18 @@ MonoBehaviour:
   notePrefab: {fileID: 6109808177558031407, guid: 70282eff321d64a46a5c4cd4f03cc575, type: 3}
   defaultSprite: {fileID: 21300000, guid: 1bbda9210988dfd4db252a09838d254f, type: 3}
   pressedSprite: {fileID: 21300000, guid: cacc39dd2a4e88a43aadeddd73e9b1e2, type: 3}
+  swipeSprite: {fileID: 21300000, guid: 9eab87682df9d944cba5b0c7a8d6a027, type: 3}
+  healSprite: {fileID: -6420971003650216701, guid: 4561585f2ec7c2e4881a67dbbdb22434, type: 3}
+  noteSound: {fileID: 8300000, guid: 723e7bd95db334747866c7ede290e261, type: 3}
+  hitSound: {fileID: 8300000, guid: 31a8691dff94c924981f818f5313b09f, type: 3}
+  holdSound: {fileID: 8300000, guid: 51b8e809b56915a4185c0a158ef8acc0, type: 3}
+  laneAudioSource: {fileID: 0}
   laneImage: {fileID: 1981472257}
   laneSpriteRenderer: {fileID: 680219267}
   longNoteMinSeconds: 0.6
-  debugHolds: 0
   holdReleaseWindow: 0.2
   requireRelease: 1
-  endStamps: []
-  isHold: 
-  swipeNotePrefab: {fileID: 6109808177558031407, guid: 1eff5dab9cb692049b590e4087b5ff7b, type: 3}
+  requireSwipeUp: 1
   swipeOctave: 99
   swipeIndices: 
   swipeMinDistance: 40
@@ -193,25 +196,13 @@ MonoBehaviour:
   swipeMarginMultiplier: 1.5
   swipeAnywhere: 1
   laneColumnPadding: 0.5
-  swipeDebugAction:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Swipe Debug
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 0b3e07b5-b6d4-419a-a38b-f11594d17864
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
-  debugSwipe: 0
-  isSwipe: 
   healIndices: 
+  timeStamps: []
+  endStamps: []
+  isHold: 
+  isSwipe: 
   isHeal: 
   notes: []
-  timeStamps: []
 --- !u!222 &74947845
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -261,7 +252,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 150424581}
-  - component: {fileID: 150424582}
+  - component: {fileID: 150424583}
   m_Layer: 0
   m_Name: SongManager
   m_TagString: Untagged
@@ -284,7 +275,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1568702287}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &150424582
+--- !u!114 &150424583
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -293,24 +284,26 @@ MonoBehaviour:
   m_GameObject: {fileID: 150424580}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9bfee3696ef42754c9b995ec866c65f4, type: 3}
+  m_Script: {fileID: 11500000, guid: 2d220f5fdb9177f42b59ef7f8960943a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SongManager4
+  m_EditorClassIdentifier: Assembly-CSharp::SongManager6
   audioSource: {fileID: 0}
   songDelayInSeconds: 1
   inputDelayInMilliseconds: 0
   marginOfError: 0.2
-  fileLocation: Song1Easy.mid
+  fileLocation: song2Normal.mid
   noteSpawnY: 550
   noteTapY: 10
-  songClip: {fileID: 8300000, guid: 9d8147ae6cb4f3144b4313de02796590, type: 3}
+  songClip: {fileID: 8300000, guid: b54af1b2a7c672649b252a35205a2c5c, type: 3}
   vanishingPoint: {fileID: 1076502580}
   spawnDistance: 0.97
   lanes:
+  - {fileID: 1550623874}
   - {fileID: 382808321}
   - {fileID: 247208770}
   - {fileID: 74947844}
   - {fileID: 1144991216}
+  - {fileID: 771696351}
   noteSpeed: 2
   baseNoteTime: 3
   resultsSceneName: Results
@@ -454,15 +447,18 @@ MonoBehaviour:
   notePrefab: {fileID: 853018263577558129, guid: 461a080eb53228b40be6dcbfcc91b9f2, type: 3}
   defaultSprite: {fileID: 21300000, guid: c3c13b1f8baa5dd4a86d3dc186668178, type: 3}
   pressedSprite: {fileID: 21300000, guid: 2d10ec486261df445b73774ff82f1b69, type: 3}
+  swipeSprite: {fileID: 21300000, guid: 9eab87682df9d944cba5b0c7a8d6a027, type: 3}
+  healSprite: {fileID: -6420971003650216701, guid: 4561585f2ec7c2e4881a67dbbdb22434, type: 3}
+  noteSound: {fileID: 8300000, guid: 723e7bd95db334747866c7ede290e261, type: 3}
+  hitSound: {fileID: 8300000, guid: 31a8691dff94c924981f818f5313b09f, type: 3}
+  holdSound: {fileID: 8300000, guid: 51b8e809b56915a4185c0a158ef8acc0, type: 3}
+  laneAudioSource: {fileID: 0}
   laneImage: {fileID: 860952722}
   laneSpriteRenderer: {fileID: 680219267}
   longNoteMinSeconds: 0.6
-  debugHolds: 0
   holdReleaseWindow: 0.2
   requireRelease: 1
-  endStamps: []
-  isHold: 
-  swipeNotePrefab: {fileID: 853018263577558129, guid: caf4ab9ca7156b34b987e9008cc156a7, type: 3}
+  requireSwipeUp: 1
   swipeOctave: 99
   swipeIndices: 
   swipeMinDistance: 40
@@ -470,25 +466,13 @@ MonoBehaviour:
   swipeMarginMultiplier: 1.5
   swipeAnywhere: 1
   laneColumnPadding: 0.5
-  swipeDebugAction:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Swipe Debug
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: e95c1a3b-d2b2-4820-b384-2da1a9fcf61d
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
-  debugSwipe: 0
-  isSwipe: 
-  healIndices: 
-  isHeal: 
-  notes: []
+  healIndices: 01000000i
   timeStamps: []
+  endStamps: []
+  isHold: 
+  isSwipe: 
+  isHeal: 01y
+  notes: []
 --- !u!222 &247208771
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -935,15 +919,18 @@ MonoBehaviour:
   notePrefab: {fileID: 74301669234403697, guid: 1a0b991d3d983d142aae4d1d15a3c7dd, type: 3}
   defaultSprite: {fileID: 21300000, guid: ad187f74f2d0cc4499f39a0267b9eda8, type: 3}
   pressedSprite: {fileID: 21300000, guid: 18bf226de2d59284e904c26430f659c9, type: 3}
+  swipeSprite: {fileID: 21300000, guid: 9eab87682df9d944cba5b0c7a8d6a027, type: 3}
+  healSprite: {fileID: -6420971003650216701, guid: 4561585f2ec7c2e4881a67dbbdb22434, type: 3}
+  noteSound: {fileID: 8300000, guid: 723e7bd95db334747866c7ede290e261, type: 3}
+  hitSound: {fileID: 8300000, guid: 31a8691dff94c924981f818f5313b09f, type: 3}
+  holdSound: {fileID: 8300000, guid: 51b8e809b56915a4185c0a158ef8acc0, type: 3}
+  laneAudioSource: {fileID: 0}
   laneImage: {fileID: 779501129}
   laneSpriteRenderer: {fileID: 680219267}
   longNoteMinSeconds: 0.6
-  debugHolds: 0
   holdReleaseWindow: 0.2
   requireRelease: 1
-  endStamps: []
-  isHold: 
-  swipeNotePrefab: {fileID: 74301669234403697, guid: db58f13435e0a4340b1809a21feec692, type: 3}
+  requireSwipeUp: 1
   swipeOctave: 99
   swipeIndices: 
   swipeMinDistance: 40
@@ -951,25 +938,13 @@ MonoBehaviour:
   swipeMarginMultiplier: 1.5
   swipeAnywhere: 1
   laneColumnPadding: 0.5
-  swipeDebugAction:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Swipe Debug
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 41636869-8ba4-4cd8-80e9-0553777d195e
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
-  debugSwipe: 0
-  isSwipe: 
   healIndices: 
+  timeStamps: []
+  endStamps: []
+  isHold: 
+  isSwipe: 
   isHeal: 
   notes: []
-  timeStamps: []
 --- !u!222 &382808322
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2094,7 +2069,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ee8715f47caa354a9ca8a8c50bcfd2b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lane
-  noteRestriction: 11
+  noteRestriction: 4
   useMidiNumber: 0
   midiNoteNumber: -1
   inputAction:
@@ -2121,15 +2096,18 @@ MonoBehaviour:
   notePrefab: {fileID: 1729525504690665952, guid: d028bd0407c3ae942ae161a748ef6e18, type: 3}
   defaultSprite: {fileID: 21300000, guid: ed2984e24d5df6f46a80ead6ad2964fa, type: 3}
   pressedSprite: {fileID: 21300000, guid: 8f47ff751b3bdec48862adf0100c74fa, type: 3}
+  swipeSprite: {fileID: 21300000, guid: 9eab87682df9d944cba5b0c7a8d6a027, type: 3}
+  healSprite: {fileID: -6420971003650216701, guid: 4561585f2ec7c2e4881a67dbbdb22434, type: 3}
+  noteSound: {fileID: 8300000, guid: 723e7bd95db334747866c7ede290e261, type: 3}
+  hitSound: {fileID: 8300000, guid: 31a8691dff94c924981f818f5313b09f, type: 3}
+  holdSound: {fileID: 8300000, guid: 51b8e809b56915a4185c0a158ef8acc0, type: 3}
+  laneAudioSource: {fileID: 0}
   laneImage: {fileID: 1140282935}
   laneSpriteRenderer: {fileID: 680219267}
   longNoteMinSeconds: 0.6
-  debugHolds: 0
   holdReleaseWindow: 0.2
   requireRelease: 1
-  endStamps: []
-  isHold: 
-  swipeNotePrefab: {fileID: 1729525504690665952, guid: de9f46dcef22f3d49a781e97c77601f7, type: 3}
+  requireSwipeUp: 1
   swipeOctave: 99
   swipeIndices: 
   swipeMinDistance: 40
@@ -2137,25 +2115,13 @@ MonoBehaviour:
   swipeMarginMultiplier: 1.5
   swipeAnywhere: 1
   laneColumnPadding: 0.5
-  swipeDebugAction:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Swipe Debug
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 53b1f2ac-9c25-4348-a2f6-ec3b2582194b
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
-  debugSwipe: 0
-  isSwipe: 
   healIndices: 
+  timeStamps: []
+  endStamps: []
+  isHold: 
+  isSwipe: 01y
   isHeal: 
   notes: []
-  timeStamps: []
 --- !u!1 &779501128
 GameObject:
   m_ObjectHideFlags: 0
@@ -3487,15 +3453,18 @@ MonoBehaviour:
   notePrefab: {fileID: 1729525504690665952, guid: 2b40a9958602b2145a0781e6ff7ea37a, type: 3}
   defaultSprite: {fileID: 21300000, guid: ed2984e24d5df6f46a80ead6ad2964fa, type: 3}
   pressedSprite: {fileID: 21300000, guid: 8f47ff751b3bdec48862adf0100c74fa, type: 3}
+  swipeSprite: {fileID: 21300000, guid: 9eab87682df9d944cba5b0c7a8d6a027, type: 3}
+  healSprite: {fileID: -6420971003650216701, guid: 4561585f2ec7c2e4881a67dbbdb22434, type: 3}
+  noteSound: {fileID: 8300000, guid: 723e7bd95db334747866c7ede290e261, type: 3}
+  hitSound: {fileID: 8300000, guid: 31a8691dff94c924981f818f5313b09f, type: 3}
+  holdSound: {fileID: 8300000, guid: 51b8e809b56915a4185c0a158ef8acc0, type: 3}
+  laneAudioSource: {fileID: 0}
   laneImage: {fileID: 967951385}
   laneSpriteRenderer: {fileID: 680219267}
   longNoteMinSeconds: 0.6
-  debugHolds: 0
   holdReleaseWindow: 0.2
   requireRelease: 1
-  endStamps: []
-  isHold: 
-  swipeNotePrefab: {fileID: 1729525504690665952, guid: de9f46dcef22f3d49a781e97c77601f7, type: 3}
+  requireSwipeUp: 1
   swipeOctave: 99
   swipeIndices: 
   swipeMinDistance: 40
@@ -3503,25 +3472,13 @@ MonoBehaviour:
   swipeMarginMultiplier: 1.5
   swipeAnywhere: 1
   laneColumnPadding: 0.5
-  swipeDebugAction:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Swipe Debug
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 1adba654-6d29-4fec-a882-4688dc3755a0
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
-  debugSwipe: 0
-  isSwipe: 
   healIndices: 
+  timeStamps: []
+  endStamps: []
+  isHold: 
+  isSwipe: 
   isHeal: 
   notes: []
-  timeStamps: []
 --- !u!222 &1144991217
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4270,7 +4227,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ee8715f47caa354a9ca8a8c50bcfd2b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lane
-  noteRestriction: 2
+  noteRestriction: 1
   useMidiNumber: 0
   midiNoteNumber: -1
   inputAction:
@@ -4297,15 +4254,18 @@ MonoBehaviour:
   notePrefab: {fileID: 74301669234403697, guid: 5b1bdab2ff778a7458fecde771f56da9, type: 3}
   defaultSprite: {fileID: 21300000, guid: ad187f74f2d0cc4499f39a0267b9eda8, type: 3}
   pressedSprite: {fileID: 21300000, guid: 18bf226de2d59284e904c26430f659c9, type: 3}
+  swipeSprite: {fileID: 21300000, guid: 9eab87682df9d944cba5b0c7a8d6a027, type: 3}
+  healSprite: {fileID: -6420971003650216701, guid: 4561585f2ec7c2e4881a67dbbdb22434, type: 3}
+  noteSound: {fileID: 8300000, guid: 723e7bd95db334747866c7ede290e261, type: 3}
+  hitSound: {fileID: 8300000, guid: 31a8691dff94c924981f818f5313b09f, type: 3}
+  holdSound: {fileID: 8300000, guid: 51b8e809b56915a4185c0a158ef8acc0, type: 3}
+  laneAudioSource: {fileID: 0}
   laneImage: {fileID: 1126877123}
   laneSpriteRenderer: {fileID: 680219267}
   longNoteMinSeconds: 0.6
-  debugHolds: 0
   holdReleaseWindow: 0.2
   requireRelease: 1
-  endStamps: []
-  isHold: 
-  swipeNotePrefab: {fileID: 74301669234403697, guid: db58f13435e0a4340b1809a21feec692, type: 3}
+  requireSwipeUp: 1
   swipeOctave: 99
   swipeIndices: 
   swipeMinDistance: 40
@@ -4313,25 +4273,13 @@ MonoBehaviour:
   swipeMarginMultiplier: 1.5
   swipeAnywhere: 1
   laneColumnPadding: 0.5
-  swipeDebugAction:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Swipe Debug
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 583c26b9-2fe7-4410-806f-22191c6476d5
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
-  debugSwipe: 0
-  isSwipe: 
   healIndices: 
+  timeStamps: []
+  endStamps: []
+  isHold: 
+  isSwipe: 
   isHeal: 
   notes: []
-  timeStamps: []
 --- !u!1 &1568702286
 GameObject:
   m_ObjectHideFlags: 0
@@ -4374,8 +4322,8 @@ RectTransform:
   - {fileID: 1981472260}
   - {fileID: 967951388}
   - {fileID: 1140282938}
-  - {fileID: 382808324}
   - {fileID: 1550623871}
+  - {fileID: 382808324}
   - {fileID: 247208773}
   - {fileID: 74947847}
   - {fileID: 1144991219}
